@@ -1,4 +1,3 @@
-Welcome to the MaxiPad wiki!
 ![AppImage](https://img.xatblog.net/image/BL9sa2QODs.png)
 
 Look good!
